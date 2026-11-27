@@ -1,23 +1,42 @@
-<img src="fuguang-logo.png" alt="浮光 Logo" width="104" height="104">
+[English](README.en.md)
 
-# 浮光 · Fuguang
+# 浮光 · Codex 任务伴侣
 
-在 Mac 上跟进并行的 Codex 桌面聊天。保留完成提醒，点击聊天标题直接回到结果。
+**Mac 跑 Codex，iPhone 接着聊，Apple Watch 抬腕看完成。**
 
-![12 秒演示。两个 Codex 聊天并行运行，浮光提示完成。点击胶囊看到未读，点击标题回到原聊天。任务为演示数据。](fuguang-handoff.gif)
+> **开发预览** · 目前开放演示和试用反馈，暂未提供公开安装包。
 
-[查看浅色和深色静态预览](fuguang-preview.png)
+![浮光三端协作。Mac 任务面板、iPhone 任务首页和 Apple Watch 查看完成的协作方式。](assets/fuguang-cover-zh.jpg)
 
-当几个聊天同时运行时，浮光把未读结果放在最前面。胶囊会亮起，但不会弹出窗口。打开面板后流光熄灭，结果仍留在列表，直到你打开对应聊天或展开详情。
+并行跑几条 Codex 聊天时，浮光让你少切几次窗口。离开桌面后，在手表上打开浮光，就能看到同步过来的未读完成。想看具体问题、检查附件或继续原聊天时，拿起 iPhone 就能跟进。
 
-- 点击标题打开原聊天，点击右侧「···」查看该聊天记录中的模型、访问和用量。
-- 可以按标题或工作目录找聊天，范围包含折叠的历史聊天。只有一个可跳转的搜索结果时，按回车即可打开。
-- 基础任务监控读取当前 Mac 上的 Codex 日志和聊天标题索引，无需安装 Hook。数据在本机处理。
+![三端接力动图。Mac 显示新结果，iPhone 展示待答问题和附件，Apple Watch 查看未读完成。](assets/fuguang-workflow-zh.gif)
 
-当前是 Apple 芯片 Mac 的开发测试版。需要兼容的 Codex 桌面版本和本机任务日志。正式签名和公证待完成。模型和默认权限的切换、原生审批接管仍待接通。
+Mac 画面来自本机运行的浮光界面，iPhone 画面来自 iOS 模拟器，均使用示例任务。Apple Watch 一幕说明手表如何经配对的 iPhone 获取未读完成。
 
-如果你经常在 Mac 上并行使用 Codex 桌面聊天，欢迎到 Issues 新建「试用反馈」。只看过演示也可以反馈最近一次漏看结果或反复切窗口的经历。提交前请删除项目名称、目录、聊天内容和账号信息。
+[Mac 原生界面](assets/screenshots/mac-zh.png) · [iPhone 首页](assets/screenshots/iphone-home-zh.png) · [iPhone 任务详情](assets/screenshots/iphone-detail-zh.png)
 
----
+## 三台设备，接着做同一件事
 
-Follow parallel Codex desktop chats on your Mac. Open the capsule to see unread results, then click a title to return to its chat. Float uses local Codex records for basic monitoring. This is a development preview for Apple silicon Macs. [Light and dark preview](fuguang-preview.png).
+| 设备 | 什么时候用 |
+| --- | --- |
+| **Mac** | 同时让 Codex 改界面、跑测试、整理文档。浮光胶囊显示并行进度，新结果出现时边缘亮起，点任务标题回到原聊天。 |
+| **iPhone** | 想知道 Codex 在等什么、刚做完什么。打开问题与选项、回复、记录或附件，再通过打字、听写或附文件继续原聊天。 |
+| **Apple Watch** | 手边不方便拿手机，抬腕打开浮光看哪些任务完成后还没读。点任务标题，可以让 Mac 打开对应聊天。 |
+
+## 功能一览
+
+- **Mac 悬浮胶囊**　看任务状态、用量和聊天记录中的模型与访问设置。点窗口外收起详情，也可以快速截图，或用语音预填新聊天草稿。
+- **iPhone 任务详情**　任务主卡可看本轮用时和 Token 用量；详情可看最新输出和聊天记录，打开图片、链接和可预览附件。支持向原聊天发送文字和文件，可用的技能与插件入口随聊天环境显示。
+- **Apple Watch 未读完成**　通过配对的 iPhone 同步完成列表。在手表浮光内可看到完成光效，也可把一条新任务草稿预填到 Mac，在 Mac 上提交。
+- **灵动岛**　显示运行中的项目数。收到完成结果时，在系统支持的显示模式下，边缘会短暂亮起。
+- **项目整理**　根据多个共同关键词找出可能相关的聊天，由你确认后再整理。
+- **基础任务监控**　在 Mac 上读取本机 Codex 的任务记录。配对设备按需读取内容，跨网连接通过加密中继转发。
+
+## 当前测试范围
+
+浮光是独立的开发测试项目，面向在 Apple 芯片 Mac 上使用 Codex 桌面版的用户。iPhone 和 Apple Watch 需要安装测试版，手表通过配对的 iPhone 与 Mac 通讯。配置跨网中继后，iPhone 可通过其他 Wi‑Fi 或蜂窝网络访问保持唤醒并运行浮光的 Mac。跨网重连稳定性仍在验证。
+
+iPhone 和 Apple Watch 的公开分发、锁屏原生推送及灵动岛后台更新仍在开发或测试。模型与默认权限在 Codex 中调整，审批决定在 Codex 中完成。
+
+**想参与首轮试用？** 如果你每天在 Mac 上并行跑几条 Codex 聊天，欢迎留言说说你遇到过哪种情况：漏看结果、没发现任务在等你，或离开电脑后想接着处理。提交前请用示例替换真实项目名、账号和目录。[报名试用或提交反馈](https://github.com/Jayszcpro/fuguang-codex/issues/new/choose)
