@@ -26,16 +26,20 @@ The Mac and iPhone images show the English Float Chat interface with sample task
 
 ## What’s in the preview
 
-- **Mac capsule.** See task status, usage, and the model and access settings recorded for a chat. Click outside the panel to close it, grab a screenshot, or dictate a draft for a new chat.
-- **iPhone task view.** See elapsed time and token usage for the current or latest turn. Read results and history, open images, links, and supported attachments, and send text or files to the original chat. Skills and plugins appear when available in that chat’s environment.
+- **Mac capsule.** See parallel chats, unread results, and recorded model and access settings. Open a chat’s ellipsis menu to see project-wide token usage and an estimated value in USD at standard API rates.
+- **iPhone task view.** See elapsed time and token usage for the current or latest turn. Read results and history, open images, links, and supported attachments, and follow up in the original chat with text, dictation, photos, videos, or files. Attachments can total up to 12 MB per message. Videos sync to the Mac and the chat receives the file path.
 - **Apple Watch unread completions.** Sync the list through the paired iPhone and see the completion effect inside the watch app. You can also send a new draft to Mac to review and submit there.
-- **Dynamic Island.** See how many projects are running. On supported system appearances, the border briefly lights when a result arrives.
+- **Dynamic Island.** See how many projects are running. When Float Chat syncs a new completion, its logo pulses in blue, purple, and pink for about five seconds.
 - **Project organization.** Find chats with shared keywords and review the suggestion before organizing them.
 - **Local monitoring.** Float Chat reads Codex task records on the Mac. Paired devices request content as needed. Cross-network traffic is encrypted through the relay.
 
+![The Float Chat logo pulses five times on the Dynamic Island when a sample task completes.](fuguang-island-logo.gif)
+
+*Completion effect captured in the iOS Simulator with a sample task. The API price is an estimate for comparing usage. Usage with missing details or rates is shown separately.*
+
 ## Developer preview
 
-Float Chat is an independent project for Codex desktop users on Apple silicon Macs. iPhone and Apple Watch require test builds. Apple Watch communicates with Mac through its paired iPhone. With a relay configured, iPhone can connect over another Wi-Fi network or cellular data while the Mac stays awake and Float Chat is running. Reconnection reliability is still being tested.
+Float Chat is an independent project for Codex desktop users on Apple silicon Macs. iPhone and Apple Watch require test builds. Apple Watch communicates with Mac through its paired iPhone. With a relay configured, iPhone can connect over another Wi-Fi network or cellular data while the Mac stays awake and Float Chat is running. Opening task details over cellular data has been verified on an iPhone. Reconnection reliability is still being tested.
 
 Public iPhone and Apple Watch distribution, native lock-screen push notifications, and background Dynamic Island updates are in development or testing. Model defaults and approval decisions are managed in Codex.
 
